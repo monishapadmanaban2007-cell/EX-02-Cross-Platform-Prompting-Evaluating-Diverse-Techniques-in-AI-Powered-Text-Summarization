@@ -19,21 +19,21 @@ Speed
 User experience
 
 ## Algorithm
-1.Article Selection: Select a 500-word technical article on "The Basics of Blockchain Technology" as the input.
+1. Article Selection: Select a technical article on "The Basics of Electric Vehicles" as the input.
 
-2.Goal Definition: Identify the target audience as undergraduate students and define the objective of producing a simple and accurate summary.
+2. Goal Definition: Identify the target audience as undergraduate Electrical and Electronics Engineering (EEE) students and define the objective of producing a simple and accurate summary.
 
-3.Basic Prompt: Provide a simple instruction asking the AI to summarize the article.
+3. Basic Prompt: Provide a simple instruction asking the AI to summarize the article on Electric Vehicles.
 
-4.Role Prompt: Assign a specific role, such as a technical content writer, to the AI.
+4. Role Prompt: Assign a specific role, such as an automotive engineering educator, to the AI.
 
-5.Context Prompt: Provide background information about the target audience and purpose of the summary.
+5. Context Prompt: Provide background information about the target audience and the purpose of the summary.
 
-6.Constraint Prompt: Add restrictions such as word limits, simple language, and important points to include.
+6. Constraint Prompt: Add restrictions such as word limits, simple language, and important points to include.
 
-7.Output Format Prompt: Specify the required structure of the final summary using headings and bullet points.
+7. Output Format Prompt: Specify the required structure of the final summary using headings and bullet points.
 
-8.Evaluation: Compare the generated outputs to understand how each prompt structure affects the summary.
+8. Evaluation: Compare the generated outputs to understand how each prompt structure affects the quality, clarity, and organization of the summary.
 # Input Article
 # Title: The Basics of Electric Vehicles
 Electric vehicles (EVs) are vehicles that use electric motors instead of traditional internal combustion engines. They are powered by rechargeable batteries and produce no direct exhaust emissions.
