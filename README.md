@@ -149,7 +149,9 @@ Conclusion: Electric vehicles are an important technology for sustainable transp
 
 ## Comparative Analysis:
 
-<img width="980" height="365" alt="Screenshot 2026-11-28 210238" src="https://github.com/user-attachments/assets/edd575cc-ed06-4bf1-b6e2-db62d9671653" />
+<img width="967" height="282" alt="Screenshot 2026-11-29 111258" src="https://github.com/user-attachments/assets/f739f5df-3666-4419-87ff-cc007c435d1c" />
+
+<img width="960" height="352" alt="Screenshot 2026-11-29 111333" src="https://github.com/user-attachments/assets/0f25b45b-5ab1-48d0-9e76-4656c0d81d05" />
 
 ## Result
 The experiment compared different prompt structures for summarizing an article on Electric Vehicle (EV) Technology.
